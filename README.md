@@ -2,6 +2,8 @@
 
 An interactive, responsive, and lightweight web-based quiz application designed to test users' knowledge. Built entirely with core web technologies, this project demonstrates DOM manipulation, event handling, and dynamic content rendering.
 
+Live Demo link:
+git [https://ankit-chauhan-dev.github.io/Quiz-app/]
 ## ✨ Features
 
 * **Dynamic Question Rendering:** Questions and choices are loaded dynamically using JavaScript.
